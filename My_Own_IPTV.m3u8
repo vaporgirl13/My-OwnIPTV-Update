@@ -140,7 +140,7 @@ https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/z9MlLFL.png" tvg-id="MiMusicaHits.us@SD",Mi Musica Hits (720p)
 http://38.188.186.47:4000/play/a04n/index.m3u8
 #EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/NlKFNHS.png" tvg-id="HTV.us@Argentina",HTV
-http://45.134.141.161:2200/ARG/HTV/index.m3u8
+http://45.171.64.30:6060/play/a012/index.m3u8
 #EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/RO9Dz3X.png" tvg-id="QuieroMusicaenmiIdioma.ar@SD",Quiero Musica
 http://158.172.155.130:8000/play/a00a/index.m3u8
 #EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/fJdvyrG.png" tvg-id="EUMusic.ua@SD",EU Music (1080p)
@@ -150,7 +150,7 @@ http://186.148.196.100:8000/play/a01s
 #EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/4DfnOTA.png" tvg-id="Bandamax.mx@SD",Bandamax (1080p)
 http://181.78.106.127:5000/play/ca064/index.m3u8
 #EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/NlKFNHS.png" tvg-id="HTV.us@SD",HTV
-https://streaming.onnethn.com/HTV/tracks-v1a1/mono.ts.m3u8
+http://45.171.64.30:6060/play/a012/index.m3u8
 #EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/Ymk6j5o.png" tvg-id="13Festival.cl@SD",13 Festival (1080p)
 https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s17054_dark_360w_270h.png" tvg-id="CNNenEspanol.us@SD",CNN en Espanol (1080p)
@@ -308,7 +308,7 @@ http://167.249.23.102:8000/play/a0g8/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/NuYwGok.png" tvg-id="TodoNovelas.es@SD",Todo Novelas (1080p)
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s140026_dark_360w_270h.png" tvg-id="TNTNovelas.us@Colombia",TNT Novelas
-http://190.61.47.54:8000/play/a02f/index.m3u8
+http://158.172.155.130:8000/play/a0at/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/KIpSdQC.png" tvg-id="AzCorazon.mx@SD",Az Corazon (720p)
 http://200.115.120.1:8000/play/ca020/index.m3u8
 #EXTINF:-1 group-title="Comedia" tvg-logo="https://i.imgur.com/6xTD3G8.png" tvg-id="ComedyCentralenEspanol.us@SD",Comedy Central en Espanol
