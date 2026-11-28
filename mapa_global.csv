@@ -68,12 +68,12 @@ My_Own_IPTV.m3u8,Totalmusic (1080p),Totalmusic.uk@HD,Totalmusic (1080p),Music,To
 My_Own_IPTV.m3u8,MTV Live (720p),MTVLive.us@SD,MTV Live (720p),Music,I485.66419.schedulesdirect.org,Música
 My_Own_IPTV.m3u8,Vevo Latino (1080p),VevoLatino.us@SD,Vevo Latino (1080p),Music,120053.samsungtvplus,Música
 My_Own_IPTV.m3u8,Mi Musica Hits (720p),MiMusicaHits.us@SD,Mi Musica Hits (720p),Music,MiMusicaHits.us@SD,Música
-My_Own_IPTV.m3u8,HTV,HTV.us@Argentina,HTV Argentina (720p),Music,canal.htv.mx,Música
+My_Own_IPTV.m3u8,HTV,HTV.us@SD,HTV (720p),Music,canal.htv.mx,Música
 My_Own_IPTV.m3u8,Quiero Musica,QuieroMusicaenmiIdioma.ar@SD,Quiero Musica en mi Idioma (1080p),Music,i551.33629.schedulesdirect.org,Música
 My_Own_IPTV.m3u8,EU Music (1080p),EUMusic.ua@SD,EU Music (1080p),Music,EU.Music.HD.[UA-UA].ua,Música
 My_Own_IPTV.m3u8,TeleHit (1080p),TeleHit.mx@SD,TeleHit (1080p),Music,I687.15211.schedulesdirect.org,Música
 My_Own_IPTV.m3u8,Bandamax (1080p),Bandamax.mx@SD,Bandamax (1080p),Music,I108.18101.schedulesdirect.org,Música
-My_Own_IPTV.m3u8,HTV,HTV.us@Argentina,HTV Argentina (720p),Music,0504,Música
+My_Own_IPTV.m3u8,HTV,HTV.us@SD,HTV (720p),Music,0504,Música
 My_Own_IPTV.m3u8,13 Festival (1080p),13Festival.cl@SD,13 Festival (1080p),Music,0163,Música
 My_Own_IPTV.m3u8,CNN en Espanol (1080p),CNNenEspanol.us@SD,CNN en Espanol (1080p),News,I192.27773.schedulesdirect.org,General
 My_Own_IPTV.m3u8,Mega 2 (1080p),Mega2.cl@SD,Mega 2 (1080p),Culture,0109,General
@@ -151,7 +151,7 @@ My_Own_IPTV.m3u8,Las Estrellas Latinoamérica,LasEstrellasLatinAmerica.mx@SD,Las
 My_Own_IPTV.m3u8,Caracol Internacional,CaracolInternacional.co@SD,Caracol Internacional (1080p),General,I144.104904.schedulesdirect.org,Novelas
 My_Own_IPTV.m3u8,Tlnovelas,TlnovelasMexico.mx@SD,Tlnovelas Mexico (1080p),Series,I699.37232.schedulesdirect.org,Novelas
 My_Own_IPTV.m3u8,Todo Novelas (1080p),TodoNovelas.es@SD,Todo Novelas (1080p),Series,ESBC43000013T,Novelas
-My_Own_IPTV.m3u8,TNT Novelas,TNTNovelas.us@Colombia,TNT Novelas Colombia (1080p),Series,I1007.140026.schedulesdirect.org,Novelas
+My_Own_IPTV.m3u8,TNT Novelas,TNTNovelas.us@Panregional,TNT Novelas (1080p),Series,I1007.140026.schedulesdirect.org,Novelas
 My_Own_IPTV.m3u8,Az Corazon (720p),AzCorazon.mx@SD,Az Corazon (720p),Series,azcorazon.pe,Novelas
 My_Own_IPTV.m3u8,Comedy Central en Espanol,ComedyCentralenEspanol.us@SD,Comedy Central en Espanol,Comedy,i249.62420.schedulesdirect.org,Comedia
 My_Own_IPTV.m3u8,Comedy Central Pluto TV,ComedyCentralPlutoTV.us@LatAm,Comedy Central Pluto TV LatAm,Comedy,115019.PlutoTV,Comedia
