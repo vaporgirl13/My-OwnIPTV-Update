@@ -1,15 +1,9 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 179
-- Sin cambios: 175
-- Enlaces actualizados: 1
+- Sin cambios: 176
+- Enlaces actualizados: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 3
-
-## Enlaces actualizados
-
-| Lista | Canal | Antes | Ahora |
-|---|---|---|---|
-| My_Own_IPTV.m3u8 | ESPN 5 Latin America (1080p) | barinaslive1.boldmss.com | 181.78.12.119:16123 |
 
 ## No estan hoy en iptv-org
 
