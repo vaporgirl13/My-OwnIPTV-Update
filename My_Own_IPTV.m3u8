@@ -50,7 +50,7 @@ https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/B5UN7C8.png" tvg-id="AzCinema.mx@SD",Az Cinema (1080p)
 http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90653_dark_360w_270h.png" tvg-id="AMCLatinAmerica.us@Panregional",AMC
-http://15.204.246.24:8080/AMCHD/index.m3u8
+http://138.121.15.230:9002/AMC/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s72534_dark_360w_270h.png" tvg-id="AXNLatinAmerica.us@South",AXN
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16288_dark_360w_270h.png" tvg-id="DePeliculaUS.us@SD",De Pelicula

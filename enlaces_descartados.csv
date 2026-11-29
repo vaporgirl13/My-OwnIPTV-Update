@@ -1,4 +1,5 @@
 archivo,canal,url
+"My_Own_IPTV.m3u8","AMC","http://15.204.246.24:8080/AMCHD/index.m3u8"
 "My_Own_IPTV.m3u8","Golden Edge (1080p)","http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8"
 "My_Own_IPTV.m3u8","Golden Edge (1080p)","http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8"
 "My_Own_IPTV.m3u8","Golden Edge (1080p)","http://38.19.41.46:8081/GOLDENEDGE/index.m3u8"

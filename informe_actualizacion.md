@@ -1,10 +1,19 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 179
-- Sin cambios: 171
+- Sin cambios: 170
 - Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 0
+- Cambiados por estar marcados como caidos: 1
 - No estan hoy en iptv-org (se conserva el enlace anterior): 5
+
+## Cambiados por estar marcados como caidos
+
+Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
+
+- **AMC** (My_Own_IPTV.m3u8)
+  - descartado: `http://15.204.246.24:8080/AMCHD/index.m3u8`
+  - nuevo: `http://138.121.15.230:9002/AMC/index.m3u8` (alternativa publicada, feed Panregional, calidad 1080p)
+  - alternativas que quedan sin probar: 2
 
 ## Marcados como caidos pero sin otro enlace
 
