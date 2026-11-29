@@ -3,17 +3,8 @@
 - Canales revisados: 179
 - Sin cambios: 160
 - Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 1
+- Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 5
-
-## Cambiados por estar marcados como caidos
-
-Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
-
-- **ESPN** (My_Own_IPTV.m3u8)
-  - descartado: `http://190.61.47.54:8000/play/a004/index.m3u8`
-  - nuevo: `https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8` (alternativa publicada, feed South, calidad 1080p)
-  - alternativas que quedan sin probar: 0
 
 ## Marcados como caidos pero sin otro enlace
 
@@ -24,6 +15,7 @@ No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en no_fun
 - **Mi Musica Hits (720p)** (My_Own_IPTV.m3u8) - `http://38.188.186.47:4000/play/a04n/index.m3u8`
 - **Quiero Musica** (My_Own_IPTV.m3u8) - `http://158.172.155.130:8000/play/a00a/index.m3u8`
 - **EU Music (1080p)** (My_Own_IPTV.m3u8) - `http://stream.mcquack.net/261/index.m3u8`
+- **ESPN** (My_Own_IPTV.m3u8) - `https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8`
 
 ## Enlaces descartados que el index sigue publicando
 
