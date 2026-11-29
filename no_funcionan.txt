@@ -8,3 +8,13 @@
 # Ejemplo:
 # TNT Novelas
 TLC
+A24 (1080p)
+Az Cinema (1080p)
+Warner Channel Sur
+Fox Sports (1080p)
+ESPN Premium HD (1080p)
+ESPN
+Quiero Musica
+EU Music (1080p)
+Mi Musica Hits (720p)
+Bom Cine (576p)
