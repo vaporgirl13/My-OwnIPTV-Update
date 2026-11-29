@@ -8,3 +8,4 @@
 # Ejemplo:
 # TNT Novelas
 TLC
+Telemundo Internacional (1080p)
