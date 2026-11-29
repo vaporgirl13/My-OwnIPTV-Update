@@ -3,29 +3,21 @@
 - Canales revisados: 179
 - Sin cambios: 160
 - Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 4
+- Cambiados por estar marcados como caidos: 2
 - No estan hoy en iptv-org (se conserva el enlace anterior): 4
 
 ## Cambiados por estar marcados como caidos
 
 Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
 
-- **A24 (1080p)** (My_Own_IPTV.m3u8)
-  - descartado: `https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8`
-  - nuevo: `https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true` (alternativa publicada, feed SD, calidad 720p)
-  - alternativas que quedan sin probar: 0
 - **TNT Novelas** (My_Own_IPTV.m3u8)
-  - descartado: `http://158.172.155.130:8000/play/a0at/index.m3u8`
-  - nuevo: `http://190.61.47.54:8000/play/a02f/index.m3u8` (alternativa publicada, feed Colombia, calidad 1080p)
-  - alternativas que quedan sin probar: 3
-- **Fox Sports (1080p)** (My_Own_IPTV.m3u8)
-  - descartado: `http://158.172.155.130:8000/play/a09x/index.m3u8`
-  - nuevo: `http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8` (alternativa publicada, feed HD, calidad -)
-  - alternativas que quedan sin probar: 0
-- **ESPN** (My_Own_IPTV.m3u8)
-  - descartado: `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8`
-  - nuevo: `http://181.78.211.244:8005/play/a08q/index.m3u8` (alternativa publicada, feed Colombia, calidad 1080p)
+  - descartado: `http://190.61.47.54:8000/play/a02f/index.m3u8`
+  - nuevo: `http://181.78.79.131:8000/play/a0na` (alternativa publicada, feed ColombiaHD, calidad 1080p)
   - alternativas que quedan sin probar: 2
+- **ESPN** (My_Own_IPTV.m3u8)
+  - descartado: `http://181.78.211.244:8005/play/a08q/index.m3u8`
+  - nuevo: `http://190.61.47.54:8000/play/a004/index.m3u8` (alternativa publicada, feed Colombia, calidad 1080p)
+  - alternativas que quedan sin probar: 1
 
 ## Marcados como caidos pero sin otro enlace
 
@@ -45,7 +37,9 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **AMC** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/AMCHD/index.m3u8`
 - **Warner Channel Sur** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/WarnerChannelHD/index.m3u8`
 - **Bom Cine (576p)** (My_Own_IPTV.m3u8) - `https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8`
+- **A24 (1080p)** (My_Own_IPTV.m3u8) - `http://138.59.227.20:8000/play/a05u/index.m3u8`
 - **Telemundo Internacional (1080p)** (My_Own_IPTV.m3u8) - `http://45.173.231.22:8000/play/a01h/index.m3u8`
+- **Fox Sports (1080p)** (My_Own_IPTV.m3u8) - `http://138.59.227.20:8000/play/a085/index.m3u8`
 - **ESPN Premium HD (1080p)** (My_Own_IPTV.m3u8) - `http://158.172.155.130:8000/play/a0ao/index.m3u8`
 
 ## No estan hoy en iptv-org
