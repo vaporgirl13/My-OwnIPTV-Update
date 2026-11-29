@@ -4,6 +4,7 @@ archivo,canal,url
 "My_Own_IPTV.m3u8","AMC","http://15.204.246.24:8080/AMCHD/index.m3u8"
 "My_Own_IPTV.m3u8","Bom Cine (576p)","https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8"
 "My_Own_IPTV.m3u8","ESPN","http://181.78.211.244:8005/play/a08q/index.m3u8"
+"My_Own_IPTV.m3u8","ESPN","http://190.61.47.54:8000/play/a004/index.m3u8"
 "My_Own_IPTV.m3u8","ESPN","https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8"
 "My_Own_IPTV.m3u8","ESPN","https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8"
 "My_Own_IPTV.m3u8","ESPN Premium HD (1080p)","http://158.172.155.130:8000/play/a0ao/index.m3u8"

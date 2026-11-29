@@ -3,21 +3,17 @@
 - Canales revisados: 179
 - Sin cambios: 160
 - Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 2
-- No estan hoy en iptv-org (se conserva el enlace anterior): 4
+- Cambiados por estar marcados como caidos: 1
+- No estan hoy en iptv-org (se conserva el enlace anterior): 5
 
 ## Cambiados por estar marcados como caidos
 
 Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
 
-- **TNT Novelas** (My_Own_IPTV.m3u8)
-  - descartado: `http://190.61.47.54:8000/play/a02f/index.m3u8`
-  - nuevo: `http://181.78.79.131:8000/play/a0na` (alternativa publicada, feed ColombiaHD, calidad 1080p)
-  - alternativas que quedan sin probar: 2
 - **ESPN** (My_Own_IPTV.m3u8)
-  - descartado: `http://181.78.211.244:8005/play/a08q/index.m3u8`
-  - nuevo: `http://190.61.47.54:8000/play/a004/index.m3u8` (alternativa publicada, feed Colombia, calidad 1080p)
-  - alternativas que quedan sin probar: 1
+  - descartado: `http://190.61.47.54:8000/play/a004/index.m3u8`
+  - nuevo: `https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8` (alternativa publicada, feed South, calidad 1080p)
+  - alternativas que quedan sin probar: 0
 
 ## Marcados como caidos pero sin otro enlace
 
@@ -46,6 +42,18 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 
 Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
 
+- **TNT Novelas** (My_Own_IPTV.m3u8) - `TNTNovelas.us@Colombia`
+  - alternativa publicada: feed Colombia, calidad 1080p
+    - enlace: `http://190.61.47.54:8000/play/a02f/index.m3u8`
+  - alternativa publicada: feed ColombiaHD, calidad 1080p
+    - enlace: `http://181.78.79.131:8000/play/a0na`
+  - alternativa publicada: feed Panregional, calidad 1080p
+    - enlace: `http://158.172.155.130:8000/play/a0at/index.m3u8`
+  - alternativa publicada: feed Panregional, calidad 1080p
+    - enlace: `http://190.93.224.42/TNT-NOVELAS/index.m3u8`
+  - alternativa publicada: feed Panregional, calidad -
+    - enlace: `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tntnovelas.stream/chunks.m3u8`
+    - User-Agent: `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18`
 - **ESPN 6 Latin America (1080p)** (My_Own_IPTV.m3u8) - `ESPN6LatinAmerica.us@SD`
 - **ESPN 3 Latin America (1080p)** (My_Own_IPTV.m3u8) - `ESPN3LatinAmerica.us@South`
   - alternativa publicada: feed Argentina, calidad -
