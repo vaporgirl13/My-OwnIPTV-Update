@@ -11,9 +11,9 @@
 Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
 
 - **Telemundo Internacional (1080p)** (My_Own_IPTV.m3u8)
-  - descartado: `http://45.173.231.22:8000/play/a01h/index.m3u8`
-  - nuevo: `http://45.173.231.22:8000/play/a097/index.m3u8` (alternativa publicada, feed South, calidad 1080p)
-  - alternativas que quedan sin probar: 5
+  - descartado: `http://45.173.231.22:8000/play/a097/index.m3u8`
+  - nuevo: `http://138.121.15.230:9002/TELEMUNDO/index.m3u8` (alternativa publicada, feed South, calidad 1080p)
+  - alternativas que quedan sin probar: 4
 
 ## Marcados como caidos pero sin otro enlace
 
