@@ -2,9 +2,15 @@ name: Actualizar listas
 on:
   schedule:
     - cron: '17 9 * * *'
+  push:
+    paths:
+      - no_funcionan.txt
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: actualizar-listas
+  cancel-in-progress: false
 jobs:
   actualizar:
     runs-on: ubuntu-latest
@@ -19,7 +25,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in My_Own_IPTV.m3u8 lista_favoritos_filtrada.m3u8 informe_actualizacion.md; do
+          for f in My_Own_IPTV.m3u8 lista_favoritos_filtrada.m3u8 informe_actualizacion.md no_funcionan.txt enlaces_descartados.csv; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           if git diff --cached --quiet; then
