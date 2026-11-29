@@ -3,20 +3,23 @@
 - Canales revisados: 179
 - Sin cambios: 172
 - Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 0
+- Cambiados por estar marcados como caidos: 1
 - No estan hoy en iptv-org (se conserva el enlace anterior): 5
+
+## Cambiados por estar marcados como caidos
+
+Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
+
+- **Golden Edge (1080p)** (My_Own_IPTV.m3u8)
+  - descartado: `http://138.121.15.230:9002/GOLDEN-EDGE/index.m3u8`
+  - nuevo: `http://168.196.127.137:6001/play/a09p/index.m3u8` (alternativa publicada, feed Panregional, calidad 1080p)
+  - alternativas que quedan sin probar: 2
 
 ## Marcados como caidos pero sin otro enlace
 
 No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en no_funcionan.txt; se vuelve a intentar en cada ejecucion.
 
 - **TLC** (My_Own_IPTV.m3u8) - `http://79.127.238.228:14433`
-
-## Enlaces descartados que el index sigue publicando
-
-Se conserva el enlace que tienes. Cuando el index publique otro distinto, se actualizara solo.
-
-- **Golden Edge (1080p)** (My_Own_IPTV.m3u8) - `http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8`
 
 ## No estan hoy en iptv-org
 
