@@ -3,17 +3,8 @@
 - Canales revisados: 179
 - Sin cambios: 171
 - Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 1
+- Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 5
-
-## Cambiados por estar marcados como caidos
-
-Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
-
-- **Telemundo Internacional (1080p)** (My_Own_IPTV.m3u8)
-  - descartado: `http://45.173.231.22:8000/play/a097/index.m3u8`
-  - nuevo: `http://138.121.15.230:9002/TELEMUNDO/index.m3u8` (alternativa publicada, feed South, calidad 1080p)
-  - alternativas que quedan sin probar: 4
 
 ## Marcados como caidos pero sin otro enlace
 
@@ -26,6 +17,7 @@ No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en no_fun
 Se conserva el enlace que tienes. Cuando el index publique otro distinto, se actualizara solo.
 
 - **Golden Edge (1080p)** (My_Own_IPTV.m3u8) - `http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8`
+- **Telemundo Internacional (1080p)** (My_Own_IPTV.m3u8) - `http://45.173.231.22:8000/play/a01h/index.m3u8`
 
 ## No estan hoy en iptv-org
 
