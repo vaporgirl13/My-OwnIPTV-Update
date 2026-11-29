@@ -1,0 +1,9 @@
+# Canales que no te cargan. Escribe uno por linea, con el nombre tal como esta en tu lista
+# (no importan mayusculas ni minusculas). Las lineas que empiezan con # se ignoran.
+#
+# Al guardar este archivo se ejecuta el actualizador: descarta el enlace actual del canal
+# y pone el siguiente publicado en iptv-org. Despues borra el nombre de este archivo.
+# Si el enlace nuevo tampoco carga, vuelve a escribir el nombre.
+#
+# Ejemplo:
+# TNT Novelas

@@ -15,8 +15,16 @@ Que hace:
     cada ejecucion vuelve a intentar todos los canales del mapa.
   * Los canales que no estan en el mapa (los que no vienen de iptv-org) no
     se tocan.
+  * CANALES CAIDOS (tu decides): escribe el nombre de un canal que no te
+    carga en no_funcionan.txt (una linea por canal). En la siguiente
+    ejecucion se descarta su enlace actual y se pone la siguiente
+    alternativa publicada en iptv-org. El enlace descartado se guarda en
+    enlaces_descartados.csv y nunca se vuelve a poner, aunque el index lo
+    siga publicando. El nombre se borra de no_funcionan.txt al cambiarlo; si
+    el nuevo tampoco carga, vuelve a escribir el nombre y pasa al siguiente.
   * Opcional: con la API de iptv-org (streams.json / channels.json) anota en
-    el informe enlaces alternativos y canales reemplazados. Nunca los usa
+    el informe los enlaces alternativos COMPLETOS (con User-Agent y Referer si
+    los tienen) y los canales reemplazados. Nunca los usa
     automaticamente: solo sugiere.
 
 Solo usa la biblioteca estandar de Python 3.
@@ -37,6 +45,9 @@ CHANNELS_URL = "https://iptv-org.github.io/api/channels.json"
 MIN_INDEX = 5000          # un index con menos canales se considera descarga rota
 MAX_MISSING = 0.5         # si falta mas de esta fraccion del mapa, algo va mal
 HDR_ATTRS = ("http-user-agent", "http-referrer")
+MAX_ALTS = 10             # alternativas completas que se listan por canal en el informe
+FLAGGED_FILE = "no_funcionan.txt"
+DISCARDED_FILE = "enlaces_descartados.csv"
 
 
 # ----------------------------------------------------------------- utilidades
@@ -108,6 +119,74 @@ def host(u):
         return u[:40]
 
 
+def norm(name):
+    """Compara nombres sin importar mayusculas ni espacios repetidos."""
+    return " ".join(name.split()).casefold()
+
+
+def read_flagged(path):
+    """Lee no_funcionan.txt. Devuelve (lineas, {nombre_normalizado: nombre})."""
+    if not os.path.exists(path):
+        return [], {}
+    with open(path, encoding="utf-8-sig") as fh:
+        lines = fh.read().splitlines()
+    names = {}
+    for l in lines:
+        s = l.strip()
+        if s and not s.startswith("#"):
+            names[norm(s)] = s
+    return lines, names
+
+
+def read_discarded(path):
+    d = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8-sig", newline="") as fh:
+            for r in csv.DictReader(fh):
+                d.setdefault((r["archivo"], r["canal"]), set()).add(r["url"])
+    return d
+
+
+def discarded_text(d):
+    rows = ["archivo,canal,url"]
+    for (a, c), urls in sorted(d.items()):
+        for u in sorted(urls):
+            rows.append(",".join('"%s"' % x.replace('"', '""') for x in (a, c, u)))
+    return "\n".join(rows) + "\n"
+
+
+def candidates(tid, new, alts, evitar, actual):
+    """Enlaces posibles para un canal, en orden: el del index, los del mismo
+    feed y luego los de otros feeds. Se saltan los descartados."""
+    chan, _, feed = tid.partition("@")
+    out, seen = [], set()
+
+    def add(url, extra, extinf, ua, ref, feed_, calidad, del_index):
+        if not url or url in seen or url in evitar or url == actual:
+            return
+        seen.add(url)
+        if extra is None:
+            extra = []
+            if ua:
+                extra.append("#EXTVLCOPT:http-user-agent=" + ua)
+            if ref:
+                extra.append("#EXTVLCOPT:http-referrer=" + ref)
+        out.append({"url": url, "extra": extra, "extinf": extinf, "feed": feed_ or "-",
+                    "quality": calidad or "-", "index": del_index})
+
+    if new:
+        add(new["url"], list(new["extra"]), new["extinf"], None, None, feed, "", True)
+    lst = alts.get(chan, [])
+    for x in lst:
+        if (x.get("feed") or "") == feed:
+            add(x["url"], None, "#EXTINF:-1", x.get("user_agent"), x.get("referrer") or x.get("http_referrer"),
+                x.get("feed"), x.get("quality"), False)
+    for x in lst:
+        add(x["url"], None, "#EXTINF:-1", x.get("user_agent"), x.get("referrer") or x.get("http_referrer"),
+            x.get("feed"), x.get("quality"), False)
+    return out
+
+
 def write_atomic(path, text):
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8", newline="\n") as fh:
@@ -132,6 +211,8 @@ def main():
     ap.add_argument("--channels", default=CHANNELS_URL, help="URL o archivo de channels.json ('' = no usar)")
     ap.add_argument("--carpeta", default=".", help="carpeta donde estan tus listas")
     ap.add_argument("--informe", default="informe_actualizacion.md")
+    ap.add_argument("--no-funcionan", default=FLAGGED_FILE, help="archivo con los canales que no cargan")
+    ap.add_argument("--descartados", default=DISCARDED_FILE, help="archivo donde se guardan los enlaces descartados")
     ap.add_argument("--dry-run", action="store_true", help="no escribe nada")
     args = ap.parse_args()
 
@@ -176,6 +257,20 @@ def main():
             if isinstance(c, dict) and c.get("replaced_by"):
                 repl[c.get("id")] = c["replaced_by"]
 
+    # 3b) canales marcados como caidos y enlaces ya descartados
+    flag_path = os.path.join(args.carpeta, args.no_funcionan)
+    disc_path = os.path.join(args.carpeta, args.descartados)
+    flag_lines, flag_names = read_flagged(flag_path)
+    disc = read_discarded(disc_path)
+    asignados = {}
+    procesados = set()
+    swapped, sin_alt, retenidos = [], [], []
+    en_mapa = set(norm(n) for (_, n) in mapa)
+    for k, v in sorted(flag_names.items()):
+        if k not in en_mapa:
+            warns.append("\"%s\" esta en %s pero no aparece en mapa_global.csv (no viene de iptv-org o el nombre "
+                         "no coincide con el de tu lista); no se cambia." % (v, args.no_funcionan))
+
     # 4) procesar cada lista
     updated, missing, ok = [], [], 0
     outputs = {}
@@ -196,10 +291,34 @@ def main():
                 continue
             vistos.add(nm)
             new = index.get(tid)
+            key = (arch, nm)
+            if norm(nm) in flag_names:
+                evitar = set(disc.get(key, ())) | asignados.get(key, set())
+                cands = candidates(tid, new, alts, evitar | set([e["url"]]), e["url"])
+                if not cands:
+                    sin_alt.append({"archivo": arch, "canal": nm, "url": e["url"]})
+                    continue
+                c = cands[0]
+                disc.setdefault(key, set()).add(e["url"])
+                asignados.setdefault(key, set()).add(c["url"])
+                swapped.append({"archivo": arch, "canal": nm, "antes": e["url"], "ahora": c["url"],
+                                "feed": c["feed"], "quality": c["quality"], "quedan": len(cands) - 1,
+                                "index": c["index"]})
+                e["url"] = c["url"]
+                e["extra"] = list(c["extra"])
+                e["extinf"] = sync_headers(e["extinf"], c["extinf"])
+                changed = True
+                procesados.add(norm(nm))
+                continue
+            if new is not None and new["url"] in disc.get(key, ()):
+                retenidos.append({"archivo": arch, "canal": nm, "url": new["url"]})
+                continue
             if new is None:
                 chan = tid.split("@")[0]
                 info = {"archivo": arch, "canal": nm, "id": tid,
-                        "alt": [(a.get("feed") or "-", a.get("quality") or "-", host(a["url"])) for a in alts.get(chan, [])[:3]],
+                        "alt": [{"feed": x.get("feed") or "-", "quality": x.get("quality") or "-", "url": x["url"],
+                                 "ua": x.get("user_agent") or "", "ref": x.get("referrer") or x.get("http_referrer") or ""}
+                                for x in alts.get(chan, [])[:MAX_ALTS]],
                         "repl": repl.get(chan)}
                 missing.append(info)
                 continue
@@ -224,7 +343,7 @@ def main():
                 out.append(e["url"])
             outputs[path] = "\n".join(out) + "\n"
 
-    total = ok + len(updated) + len(missing)
+    total = ok + len(updated) + len(missing) + len(swapped) + len(retenidos) + len(sin_alt)
     if total and len(missing) / float(total) > MAX_MISSING:
         print("ERROR: faltan %d de %d canales en iptv-org. Parece un fallo; no se cambia nada." % (len(missing), total))
         return 2
@@ -234,11 +353,36 @@ def main():
          "- Canales revisados: %d" % total,
          "- Sin cambios: %d" % ok,
          "- Enlaces actualizados: %d" % len(updated),
+         "- Cambiados por estar marcados como caidos: %d" % len(swapped),
          "- No estan hoy en iptv-org (se conserva el enlace anterior): %d" % len(missing), ""]
     if updated:
         L += ["## Enlaces actualizados", "", "| Lista | Canal | Antes | Ahora |", "|---|---|---|---|"]
         for u in updated:
             L.append("| %s | %s | %s | %s |" % (u["archivo"], u["canal"], u["antes"], u["ahora"]))
+        L.append("")
+    if swapped:
+        L += ["## Cambiados por estar marcados como caidos", "",
+              "Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, "
+              "vuelve a escribir el nombre en %s." % args.no_funcionan, ""]
+        for u in swapped:
+            L.append("- **%s** (%s)" % (u["canal"], u["archivo"]))
+            L.append("  - descartado: `%s`" % u["antes"])
+            L.append("  - nuevo: `%s` (%s, feed %s, calidad %s)" % (
+                u["ahora"], "del index" if u["index"] else "alternativa publicada", u["feed"], u["quality"]))
+            L.append("  - alternativas que quedan sin probar: %d" % u["quedan"])
+        L.append("")
+    if sin_alt:
+        L += ["## Marcados como caidos pero sin otro enlace", "",
+              "No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en %s; "
+              "se vuelve a intentar en cada ejecucion." % args.no_funcionan, ""]
+        for u in sin_alt:
+            L.append("- **%s** (%s) - `%s`" % (u["canal"], u["archivo"], u["url"]))
+        L.append("")
+    if retenidos:
+        L += ["## Enlaces descartados que el index sigue publicando", "",
+              "Se conserva el enlace que tienes. Cuando el index publique otro distinto, se actualizara solo.", ""]
+        for u in retenidos:
+            L.append("- **%s** (%s) - `%s`" % (u["canal"], u["archivo"], u["url"]))
         L.append("")
     if missing:
         L += ["## No estan hoy en iptv-org", "",
@@ -249,7 +393,12 @@ def main():
                 line += " - iptv-org dice que fue reemplazado por `%s`" % m["repl"]
             L.append(line)
             for a in m["alt"]:
-                L.append("  - alternativa publicada: feed %s, calidad %s, servidor %s" % a)
+                L.append("  - alternativa publicada: feed %s, calidad %s" % (a["feed"], a["quality"]))
+                L.append("    - enlace: `%s`" % a["url"])
+                if a["ua"]:
+                    L.append("    - User-Agent: `%s`" % a["ua"])
+                if a["ref"]:
+                    L.append("    - Referer: `%s`" % a["ref"])
         L.append("")
     if warns:
         L += ["## Avisos", ""] + ["- " + w for w in warns] + [""]
@@ -266,6 +415,11 @@ def main():
         return 0
     for path, text in outputs.items():
         write_atomic(path, text)
+    if swapped:
+        write_atomic(disc_path, discarded_text(disc))
+    if procesados:
+        resto = [l for l in flag_lines if not (l.strip() and not l.strip().startswith("#") and norm(l) in procesados)]
+        write_atomic(flag_path, "\n".join(resto) + "\n")
     write_atomic(os.path.join(args.carpeta, args.informe), report + "\n")
     return 0
 
