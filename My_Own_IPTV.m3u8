@@ -298,7 +298,7 @@ https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg0079
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/g5ShxZ7.png" tvg-id="LasEstrellasLatinAmerica.mx@SD",Las Estrellas
 http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/j2O4ndp.png" tvg-id="TelemundoInternacional.us@South",Telemundo Internacional (1080p)
-http://45.173.231.22:8000/play/a01h/index.m3u8
+http://45.173.231.22:8000/play/a097/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s116151_dark_360w_270h.png" tvg-id="LasEstrellasLatinAmerica.mx@SD",Las Estrellas Latinoamérica
 http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s39719_dark_360w_270h.png" tvg-id="CaracolInternacional.co@SD",Caracol Internacional
