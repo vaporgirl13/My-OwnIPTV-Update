@@ -8,3 +8,4 @@
 # Ejemplo:
 # TNT Novelas
 TLC
+AMC
