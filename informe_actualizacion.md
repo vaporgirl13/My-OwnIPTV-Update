@@ -1,10 +1,23 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 179
-- Sin cambios: 160
+- Sin cambios: 159
 - Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 0
+- Cambiados por estar marcados como caidos: 2
 - No estan hoy en iptv-org (se conserva el enlace anterior): 5
+
+## Cambiados por estar marcados como caidos
+
+Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
+
+- **History 2** (My_Own_IPTV.m3u8)
+  - descartado: `http://138.121.15.230:9002/HISTORY-2/index.m3u8`
+  - nuevo: `http://181.225.190.242:8000/play/a023` (alternativa publicada, feed Panregional, calidad 1080p)
+  - alternativas que quedan sin probar: 2
+- **ESPN** (My_Own_IPTV.m3u8)
+  - descartado: `https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8`
+  - nuevo: `https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8` (del index, feed Mexico, calidad -)
+  - alternativas que quedan sin probar: 3
 
 ## Marcados como caidos pero sin otro enlace
 
@@ -15,7 +28,6 @@ No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en no_fun
 - **Mi Musica Hits (720p)** (My_Own_IPTV.m3u8) - `http://38.188.186.47:4000/play/a04n/index.m3u8`
 - **Quiero Musica** (My_Own_IPTV.m3u8) - `http://158.172.155.130:8000/play/a00a/index.m3u8`
 - **EU Music (1080p)** (My_Own_IPTV.m3u8) - `http://stream.mcquack.net/261/index.m3u8`
-- **ESPN** (My_Own_IPTV.m3u8) - `https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8`
 
 ## Enlaces descartados que el index sigue publicando
 
