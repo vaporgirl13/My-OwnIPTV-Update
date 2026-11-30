@@ -1,16 +1,10 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 179
-- Sin cambios: 163
-- Enlaces actualizados: 1
+- Sin cambios: 164
+- Enlaces actualizados: 0
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 0
-
-## Enlaces actualizados
-
-| Lista | Canal | Antes | Ahora |
-|---|---|---|---|
-| My_Own_IPTV.m3u8 | ESPN 2 Latin America (1080p) | barinaslive1.boldmss.com | bantel-cdn1.iptvperu.tv:1936 |
 
 ## Marcados como caidos pero sin otro enlace
 
