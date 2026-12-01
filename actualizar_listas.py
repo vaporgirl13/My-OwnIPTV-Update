@@ -15,6 +15,15 @@ Que hace:
     cada ejecucion vuelve a intentar todos los canales del mapa.
   * Los canales que no estan en el mapa (los que no vienen de iptv-org) no
     se tocan.
+  * PAUSAR CANALES (tu decides): escribe el nombre de un canal en pausar.txt
+    y se quita de la lista principal, pero su ultimo enlace, su categoria y
+    su fecha quedan guardados en canales_en_pausa.json. Cuando el index
+    publique para ese canal un enlace distinto al que tenia, vuelve solo a su
+    categoria. Para traerlo de vuelta ya (con su ultimo enlace), escribe su
+    nombre en reanudar.txt (vuelve con su ultimo enlace, y como cualquier
+    canal toma luego el enlace del index, salvo que ese enlace lo hayas
+    descartado). Solo se pueden pausar canales que estan en
+    mapa_global.csv, porque si no el actualizador no sabria cuando volver.
   * CANALES CAIDOS (tu decides): escribe el nombre de un canal que no te
     carga en no_funcionan.txt (una linea por canal). En la siguiente
     ejecucion se descarta su enlace actual y se pone la siguiente
@@ -35,6 +44,7 @@ import json
 import os
 import re
 import sys
+import datetime
 import urllib.request
 from urllib.parse import urlparse
 
@@ -48,6 +58,9 @@ HDR_ATTRS = ("http-user-agent", "http-referrer")
 MAX_ALTS = 10             # alternativas completas que se listan por canal en el informe
 FLAGGED_FILE = "no_funcionan.txt"
 DISCARDED_FILE = "enlaces_descartados.csv"
+PAUSE_FILE = "pausar.txt"
+RESUME_FILE = "reanudar.txt"
+PAUSED_STATE = "canales_en_pausa.json"
 
 
 # ----------------------------------------------------------------- utilidades
@@ -187,6 +200,36 @@ def candidates(tid, new, alts, evitar, actual):
     return out
 
 
+def read_paused(path):
+    if not os.path.exists(path):
+        return []
+    try:
+        with open(path, encoding="utf-8-sig") as fh:
+            data = json.load(fh)
+    except ValueError:
+        return []
+    return data if isinstance(data, list) else []
+
+
+def rewrite_flagged(path, lines, done):
+    """Quita de un archivo de nombres las lineas ya procesadas (deja comentarios)."""
+    resto = [l for l in lines if not (l.strip() and not l.strip().startswith("#") and norm(l) in done)]
+    write_atomic(path, "\n".join(resto) + "\n")
+
+
+def insert_entry(entries, ent):
+    """Pone la entrada al final de su categoria (o al final de la lista)."""
+    g = attr(ent["extinf"], "group-title")
+    pos = None
+    for i, e in enumerate(entries):
+        if g and attr(e["extinf"], "group-title") == g:
+            pos = i
+    if pos is None:
+        entries.append(ent)
+    else:
+        entries.insert(pos + 1, ent)
+
+
 def write_atomic(path, text):
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8", newline="\n") as fh:
@@ -213,6 +256,9 @@ def main():
     ap.add_argument("--informe", default="informe_actualizacion.md")
     ap.add_argument("--no-funcionan", default=FLAGGED_FILE, help="archivo con los canales que no cargan")
     ap.add_argument("--descartados", default=DISCARDED_FILE, help="archivo donde se guardan los enlaces descartados")
+    ap.add_argument("--pausar", default=PAUSE_FILE, help="archivo con los canales a quitar de la lista")
+    ap.add_argument("--reanudar", default=RESUME_FILE, help="archivo con los canales a devolver ya a la lista")
+    ap.add_argument("--en-pausa", default=PAUSED_STATE, help="archivo donde se guardan los canales en pausa")
     ap.add_argument("--dry-run", action="store_true", help="no escribe nada")
     args = ap.parse_args()
 
@@ -271,6 +317,22 @@ def main():
             warns.append("\"%s\" esta en %s pero no aparece en mapa_global.csv (no viene de iptv-org o el nombre "
                          "no coincide con el de tu lista); no se cambia." % (v, args.no_funcionan))
 
+    # 3c) canales a pausar / reanudar y estado de los que ya estan en pausa
+    pause_path = os.path.join(args.carpeta, args.pausar)
+    resume_path = os.path.join(args.carpeta, args.reanudar)
+    state_path = os.path.join(args.carpeta, args.en_pausa)
+    pause_lines, pause_names = read_flagged(pause_path)
+    resume_lines, resume_names = read_flagged(resume_path)
+    en_pausa = read_paused(state_path)
+    hoy = datetime.date.today().isoformat()
+    puestos, vueltos = [], []
+    pausa_hecha, reanuda_hecha = set(), set()
+    estado_cambio = False
+    for k, v in sorted(list(pause_names.items()) + list(resume_names.items())):
+        if k not in en_mapa and k in pause_names:
+            warns.append("\"%s\" esta en %s pero no aparece en mapa_global.csv; no se pausa (no podria volver solo)."
+                         % (v, args.pausar))
+
     # 4) procesar cada lista
     updated, missing, ok = [], [], 0
     outputs = {}
@@ -284,6 +346,48 @@ def main():
         header, entries = parse_m3u(text)
         changed = False
         vistos = set()
+        # --- pausar: se quitan de la lista y se guardan
+        conservar = []
+        for e in entries:
+            nm = chan_name(e["extinf"])
+            tid = mapa.get((arch, nm))
+            if tid is not None and norm(nm) in pause_names:
+                nidx = index.get(tid)
+                en_pausa.append({"archivo": arch, "canal": nm, "tvg_id": tid, "extinf": e["extinf"],
+                                 "extra": list(e["extra"]), "url": e["url"], "url_index": nidx["url"] if nidx else None,
+                                 "pausado": hoy})
+                puestos.append({"archivo": arch, "canal": nm, "url": e["url"]})
+                pausa_hecha.add(norm(nm))
+                vistos.add(nm)
+                changed = True
+                estado_cambio = True
+                continue
+            conservar.append(e)
+        entries = conservar
+        # --- reanudar: vuelven por orden tuya o porque el index publico un enlace distinto
+        for p in [x for x in en_pausa if x["archivo"] == arch and norm(x["canal"]) not in pausa_hecha]:
+            key = (arch, p["canal"])
+            nidx = index.get(p["tvg_id"])
+            manual = norm(p["canal"]) in resume_names
+            nuevo = None
+            if manual:
+                nuevo = {"extinf": p["extinf"], "extra": list(p["extra"]), "url": p["url"], "motivo": "orden tuya (reanudar.txt)"}
+            elif nidx is not None and nidx["url"] not in (p["url"], p.get("url_index")) \
+                    and nidx["url"] not in disc.get(key, ()):
+                nuevo = {"extinf": sync_headers(p["extinf"], nidx["extinf"]), "extra": list(nidx["extra"]),
+                         "url": nidx["url"], "motivo": "el index publico un enlace distinto"}
+            if nuevo:
+                ent = {"extinf": nuevo["extinf"], "extra": nuevo["extra"], "url": nuevo["url"]}
+                insert_entry(entries, ent)
+                en_pausa.remove(p)
+                vueltos.append({"archivo": arch, "canal": p["canal"], "ent": ent, "motivo": nuevo["motivo"]})
+                if manual:
+                    reanuda_hecha.add(norm(p["canal"]))
+                changed = True
+                estado_cambio = True
+        for p in en_pausa:
+            if p["archivo"] == arch:
+                vistos.add(p["canal"])
         for e in entries:
             nm = chan_name(e["extinf"])
             tid = mapa.get((arch, nm))
@@ -360,6 +464,23 @@ def main():
         for u in updated:
             L.append("| %s | %s | %s | %s |" % (u["archivo"], u["canal"], u["antes"], u["ahora"]))
         L.append("")
+    if puestos:
+        L += ["## Canales puestos en pausa", "",
+              "Se quitaron de la lista. Vuelven solos cuando el index publique un enlace distinto.", ""]
+        for u in puestos:
+            L.append("- **%s** (%s) - ultimo enlace: `%s`" % (u["canal"], u["archivo"], u["url"]))
+        L.append("")
+    if vueltos:
+        L += ["## Canales que volvieron a la lista", ""]
+        for u in vueltos:
+            L.append("- **%s** (%s) - %s: `%s`" % (u["canal"], u["archivo"], u["motivo"], u["ent"]["url"]))
+        L.append("")
+    if en_pausa:
+        L += ["## Canales en pausa", "",
+              "Esperando un enlace nuevo en el index (o que los reanudes con %s)." % args.reanudar, ""]
+        for p in sorted(en_pausa, key=lambda x: (x["archivo"], x["canal"].lower())):
+            L.append("- **%s** (%s) - en pausa desde %s - ultimo enlace: `%s`" % (p["canal"], p["archivo"], p["pausado"], p["url"]))
+        L.append("")
     if swapped:
         L += ["## Cambiados por estar marcados como caidos", "",
               "Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, "
@@ -417,9 +538,14 @@ def main():
         write_atomic(path, text)
     if swapped:
         write_atomic(disc_path, discarded_text(disc))
-    if procesados:
-        resto = [l for l in flag_lines if not (l.strip() and not l.strip().startswith("#") and norm(l) in procesados)]
-        write_atomic(flag_path, "\n".join(resto) + "\n")
+    if (procesados | pausa_hecha) and os.path.exists(flag_path):
+        rewrite_flagged(flag_path, flag_lines, procesados | pausa_hecha)
+    if pausa_hecha:
+        rewrite_flagged(pause_path, pause_lines, pausa_hecha)
+    if reanuda_hecha:
+        rewrite_flagged(resume_path, resume_lines, reanuda_hecha)
+    if estado_cambio:
+        write_atomic(state_path, json.dumps(en_pausa, ensure_ascii=False, indent=2) + "\n")
     write_atomic(os.path.join(args.carpeta, args.informe), report + "\n")
     return 0
 

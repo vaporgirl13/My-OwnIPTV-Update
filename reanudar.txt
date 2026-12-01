@@ -1,0 +1,6 @@
+# Canales en pausa que quieres DEVOLVER ya a la lista, sin esperar a que el index cambie.
+# Escribe uno por linea, con el nombre tal como esta en tu lista. Las lineas con # se ignoran.
+# Vuelve con su ultimo enlace; despues se actualiza como cualquier otro canal.
+#
+# Ejemplo:
+# EU Music (1080p)

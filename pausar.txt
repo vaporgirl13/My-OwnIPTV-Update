@@ -1,0 +1,11 @@
+# Canales que quieres QUITAR de la lista principal sin perder su rastro.
+# Escribe uno por linea, con el nombre tal como esta en tu lista (no importan mayusculas).
+# Las lineas que empiezan con # se ignoran.
+#
+# Al guardar este archivo se ejecuta el actualizador: quita el canal de la lista y guarda su
+# ultimo enlace y su categoria en canales_en_pausa.json. Cuando el index de iptv-org publique
+# un enlace distinto para ese canal, vuelve solo a su categoria.
+# Solo se pueden pausar canales que estan en mapa_global.csv.
+#
+# Ejemplo:
+# EU Music (1080p)
