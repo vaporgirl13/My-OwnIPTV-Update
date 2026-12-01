@@ -78,5 +78,15 @@
     "url": "https://edge.enhdtv.com/redamerica/index.m3u8",
     "url_index": "https://edge.enhdtv.com/redamerica/index.m3u8",
     "pausado": "2026-12-01"
+  },
+  {
+    "archivo": "My_Own_IPTV.m3u8",
+    "canal": "Az Corazon (720p)",
+    "tvg_id": "AzCorazon.mx@SD",
+    "extinf": "#EXTINF:-1 group-title=\"Novelas\" tvg-logo=\"https://i.imgur.com/KIpSdQC.png\" tvg-id=\"AzCorazon.mx@SD\",Az Corazon (720p)",
+    "extra": [],
+    "url": "http://200.115.120.1:8000/play/ca020/index.m3u8",
+    "url_index": "http://200.115.120.1:8000/play/ca020/index.m3u8",
+    "pausado": "2026-12-01"
   }
 ]

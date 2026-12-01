@@ -296,8 +296,6 @@ http://45.238.141.222:8000/play/a0oo/index.m3u8
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s140026_dark_360w_270h.png" tvg-id="TNTNovelas.us@Colombia",TNT Novelas
 http://181.78.79.131:8000/play/a0na
-#EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/KIpSdQC.png" tvg-id="AzCorazon.mx@SD",Az Corazon (720p)
-http://200.115.120.1:8000/play/ca020/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/VGnbWjO.png" tvg-id="PasionesLatinAmerica.us@SD",Pasiones
 http://15.204.246.24:8080/PasionesHD/index.m3u8
 #EXTINF:-1 group-title="Comedia" tvg-logo="https://i.imgur.com/6xTD3G8.png" tvg-id="ComedyCentralenEspanol.us@SD",Comedy Central en Espanol

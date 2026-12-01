@@ -1,6 +1,6 @@
 # Informe de actualizacion de listas
 
-- Canales revisados: 172
+- Canales revisados: 171
 - Sin cambios: 154
 - Enlaces actualizados: 0
 - Cambiados por estar marcados como caidos: 0
@@ -10,16 +10,14 @@
 
 Se quitaron de la lista. Vuelven solos cuando el index publique un enlace distinto.
 
-- **Cartoonito** (My_Own_IPTV.m3u8) - ultimo enlace: `http://45.173.12.70:8000/play/a0hh`
-- **Telefe Buenos Aires (1080p)** (My_Own_IPTV.m3u8) - ultimo enlace: `http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8`
-- **Tlnovelas** (My_Own_IPTV.m3u8) - ultimo enlace: `http://167.249.23.102:8000/play/a0g8/index.m3u8`
-- **Red America TV (1080p)** (My_Own_IPTV.m3u8) - ultimo enlace: `https://edge.enhdtv.com/redamerica/index.m3u8`
+- **Az Corazon (720p)** (My_Own_IPTV.m3u8) - ultimo enlace: `http://200.115.120.1:8000/play/ca020/index.m3u8`
 
 ## Canales en pausa
 
 Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
 
 - **Az Cinema (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8`
+- **Az Corazon (720p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://200.115.120.1:8000/play/ca020/index.m3u8`
 - **Cartoonito** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://45.173.12.70:8000/play/a0hh`
 - **EU Music (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://stream.mcquack.net/261/index.m3u8`
 - **Mi Musica Hits (720p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://38.188.186.47:4000/play/a04n/index.m3u8`
@@ -27,12 +25,6 @@ Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
 - **Red America TV (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `https://edge.enhdtv.com/redamerica/index.m3u8`
 - **Telefe Buenos Aires (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8`
 - **Tlnovelas** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://167.249.23.102:8000/play/a0g8/index.m3u8`
-
-## Marcados como caidos pero sin otro enlace
-
-No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en no_funcionan.txt; se vuelve a intentar en cada ejecucion.
-
-- **Az Corazon (720p)** (My_Own_IPTV.m3u8) - `http://200.115.120.1:8000/play/ca020/index.m3u8`
 
 ## Enlaces descartados que el index sigue publicando
 
@@ -64,8 +56,4 @@ Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
     - enlace: `http://15.204.246.24:8080/DHEHD/index.m3u8`
   - alternativa publicada: feed SD, calidad 1080p
     - enlace: `https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8`
-
-## Avisos
-
-- "Az Corazon" esta en pausar.txt pero no aparece en mapa_global.csv; no se pausa (no podria volver solo).
 
