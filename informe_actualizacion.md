@@ -1,9 +1,9 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 176
-- Sin cambios: 155
+- Sin cambios: 154
 - Enlaces actualizados: 0
-- Cambiados por estar marcados como caidos: 1
+- Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 1
 
 ## Canales en pausa
@@ -15,15 +15,6 @@ Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
 - **Mi Musica Hits (720p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://38.188.186.47:4000/play/a04n/index.m3u8`
 - **Quiero Musica** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://158.172.155.130:8000/play/a00a/index.m3u8`
 
-## Cambiados por estar marcados como caidos
-
-Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
-
-- **ESPN** (My_Own_IPTV.m3u8)
-  - descartado: `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8`
-  - nuevo: `http://181.78.211.244:8005/play/a08q/index.m3u8` (alternativa publicada, feed Colombia, calidad 1080p)
-  - alternativas que quedan sin probar: 2
-
 ## Marcados como caidos pero sin otro enlace
 
 No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en no_funcionan.txt; se vuelve a intentar en cada ejecucion.
@@ -32,6 +23,7 @@ No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en no_fun
 - **Telefe Buenos Aires (1080p)** (My_Own_IPTV.m3u8) - `http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8`
 - **Tlnovelas** (My_Own_IPTV.m3u8) - `http://167.249.23.102:8000/play/a0g8/index.m3u8`
 - **Az Corazon (720p)** (My_Own_IPTV.m3u8) - `http://200.115.120.1:8000/play/ca020/index.m3u8`
+- **Red America TV (1080p)** (My_Own_IPTV.m3u8) - `https://edge.enhdtv.com/redamerica/index.m3u8`
 
 ## Enlaces descartados que el index sigue publicando
 
@@ -51,6 +43,7 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **Fox Sports (1080p)** (My_Own_IPTV.m3u8) - `http://138.59.227.20:8000/play/a085/index.m3u8`
 - **ESPN Premium HD (1080p)** (My_Own_IPTV.m3u8) - `http://158.172.155.130:8000/play/a0ao/index.m3u8`
 - **ESPN 2 Latin America (1080p)** (My_Own_IPTV.m3u8) - `https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8`
+- **ESPN** (My_Own_IPTV.m3u8) - `https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8`
 - **Cosmos Tv** (My_Own_IPTV.m3u8) - `https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8`
 
 ## No estan hoy en iptv-org
