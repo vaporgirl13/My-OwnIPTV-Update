@@ -1,29 +1,37 @@
 # Informe de actualizacion de listas
 
-- Canales revisados: 180
-- Sin cambios: 159
-- Enlaces actualizados: 4
-- Cambiados por estar marcados como caidos: 0
+- Canales revisados: 176
+- Sin cambios: 163
+- Enlaces actualizados: 0
+- Cambiados por estar marcados como caidos: 1
 - No estan hoy en iptv-org (se conserva el enlace anterior): 3
 
-## Enlaces actualizados
+## Canales puestos en pausa
 
-| Lista | Canal | Antes | Ahora |
-|---|---|---|---|
-| My_Own_IPTV.m3u8 | ESPN 6 Latin America (1080p) | barinaslive1.boldmss.com | 360tv-live1.boldmss.com |
-| My_Own_IPTV.m3u8 | ESPN 3 Latin America (1080p) | barinaslive1.boldmss.com | 360tv-live1.boldmss.com |
-| My_Own_IPTV.m3u8 | ESPN Latin America (1080p) | barinaslive1.boldmss.com | 360tv-live1.boldmss.com |
-| My_Own_IPTV.m3u8 | ESPN 4 Latin America (1080p) | barinaslive1.boldmss.com | 360tv-live1.boldmss.com |
+Se quitaron de la lista. Vuelven solos cuando el index publique un enlace distinto.
 
-## Marcados como caidos pero sin otro enlace
+- **Az Cinema (1080p)** (My_Own_IPTV.m3u8) - ultimo enlace: `http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8`
+- **Mi Musica Hits (720p)** (My_Own_IPTV.m3u8) - ultimo enlace: `http://38.188.186.47:4000/play/a04n/index.m3u8`
+- **Quiero Musica** (My_Own_IPTV.m3u8) - ultimo enlace: `http://158.172.155.130:8000/play/a00a/index.m3u8`
+- **EU Music (1080p)** (My_Own_IPTV.m3u8) - ultimo enlace: `http://stream.mcquack.net/261/index.m3u8`
 
-No hay mas enlaces publicados. Se conserva el actual y el nombre sigue en no_funcionan.txt; se vuelve a intentar en cada ejecucion.
+## Canales en pausa
 
-- **Az Cinema (1080p)** (My_Own_IPTV.m3u8) - `http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8`
-- **TLC** (My_Own_IPTV.m3u8) - `http://79.127.238.228:14433`
-- **Mi Musica Hits (720p)** (My_Own_IPTV.m3u8) - `http://38.188.186.47:4000/play/a04n/index.m3u8`
-- **Quiero Musica** (My_Own_IPTV.m3u8) - `http://158.172.155.130:8000/play/a00a/index.m3u8`
-- **EU Music (1080p)** (My_Own_IPTV.m3u8) - `http://stream.mcquack.net/261/index.m3u8`
+Esperando un enlace nuevo en el index (o que los reanudes con reanudar.txt).
+
+- **Az Cinema (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8`
+- **EU Music (1080p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://stream.mcquack.net/261/index.m3u8`
+- **Mi Musica Hits (720p)** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://38.188.186.47:4000/play/a04n/index.m3u8`
+- **Quiero Musica** (My_Own_IPTV.m3u8) - en pausa desde 2026-12-01 - ultimo enlace: `http://158.172.155.130:8000/play/a00a/index.m3u8`
+
+## Cambiados por estar marcados como caidos
+
+Se descarto el enlace anterior y se puso el siguiente publicado. Si tampoco carga, vuelve a escribir el nombre en no_funcionan.txt.
+
+- **TLC** (My_Own_IPTV.m3u8)
+  - descartado: `http://79.127.238.228:14433`
+  - nuevo: `http://38.134.250.110:8000/play/a00n/index.m3u8` (del index, feed Panregional, calidad -)
+  - alternativas que quedan sin probar: 0
 
 ## Enlaces descartados que el index sigue publicando
 

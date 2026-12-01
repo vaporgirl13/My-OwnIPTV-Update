@@ -1,0 +1,42 @@
+[
+  {
+    "archivo": "My_Own_IPTV.m3u8",
+    "canal": "Az Cinema (1080p)",
+    "tvg_id": "AzCinema.mx@SD",
+    "extinf": "#EXTINF:-1 group-title=\"Películas\" tvg-logo=\"https://i.imgur.com/B5UN7C8.png\" tvg-id=\"AzCinema.mx@SD\",Az Cinema (1080p)",
+    "extra": [],
+    "url": "http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8",
+    "url_index": "http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8",
+    "pausado": "2026-12-01"
+  },
+  {
+    "archivo": "My_Own_IPTV.m3u8",
+    "canal": "Mi Musica Hits (720p)",
+    "tvg_id": "MiMusicaHits.us@SD",
+    "extinf": "#EXTINF:-1 group-title=\"Música\" tvg-logo=\"https://i.imgur.com/z9MlLFL.png\" tvg-id=\"MiMusicaHits.us@SD\",Mi Musica Hits (720p)",
+    "extra": [],
+    "url": "http://38.188.186.47:4000/play/a04n/index.m3u8",
+    "url_index": "http://38.188.186.47:4000/play/a04n/index.m3u8",
+    "pausado": "2026-12-01"
+  },
+  {
+    "archivo": "My_Own_IPTV.m3u8",
+    "canal": "Quiero Musica",
+    "tvg_id": "QuieroMusicaenmiIdioma.ar@SD",
+    "extinf": "#EXTINF:-1 group-title=\"Música\" tvg-logo=\"https://i.imgur.com/RO9Dz3X.png\" tvg-id=\"QuieroMusicaenmiIdioma.ar@SD\",Quiero Musica",
+    "extra": [],
+    "url": "http://158.172.155.130:8000/play/a00a/index.m3u8",
+    "url_index": "http://158.172.155.130:8000/play/a00a/index.m3u8",
+    "pausado": "2026-12-01"
+  },
+  {
+    "archivo": "My_Own_IPTV.m3u8",
+    "canal": "EU Music (1080p)",
+    "tvg_id": "EUMusic.ua@SD",
+    "extinf": "#EXTINF:-1 group-title=\"Música\" tvg-logo=\"https://i.imgur.com/fJdvyrG.png\" tvg-id=\"EUMusic.ua@SD\",EU Music (1080p)",
+    "extra": [],
+    "url": "http://stream.mcquack.net/261/index.m3u8",
+    "url_index": "http://stream.mcquack.net/261/index.m3u8",
+    "pausado": "2026-12-01"
+  }
+]

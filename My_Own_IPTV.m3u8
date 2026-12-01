@@ -47,8 +47,6 @@ http://45.167.1.138:8000/play/a06m
 http://15.204.246.24:8080/CinecanalHD/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/cZWoJWD.png" tvg-id="CinemaxLatinAmerica.us@SD",Cinemax
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
-#EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/B5UN7C8.png" tvg-id="AzCinema.mx@SD",Az Cinema (1080p)
-http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90653_dark_360w_270h.png" tvg-id="AMCLatinAmerica.us@Panregional",AMC
 http://138.121.15.230:9002/AMC/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s72534_dark_360w_270h.png" tvg-id="AXNLatinAmerica.us@South",AXN
@@ -126,7 +124,7 @@ http://38.87.224.19:2220/play/a01p/index.m3u8
 #EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s97571_dark_360w_270h.png" tvg-id="DiscoveryHomeHealthLatinAmerica.mx@South",Discovery Home & Health
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s73822_dark_360w_270h.png" tvg-id="TLCLatinAmerica.us@Panregional",TLC
-http://79.127.238.228:14433
+http://38.134.250.110:8000/play/a00n/index.m3u8
 #EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://i.imgur.com/FqFxog1.png" tvg-id="GarageTVLatinAmerica.ar@SD",Garage TV Latin America
 https://stream1.sersat.com/hls/garagetv.m3u8
 #EXTINF:-1 group-title="Estilo de Vida" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d64983e2-55b1-410b-9599-98a28f7b94ba/Logo_ElMueble_1500x1000_AllWhite_-_Belen_Bruno.png" tvg-id="ElMueble.es@SD",El Mueble (720p)
@@ -137,14 +135,8 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/D7SwmuB.png" tvg-id="VevoLatino.us@SD",Vevo Latino (1080p)
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/z9MlLFL.png" tvg-id="MiMusicaHits.us@SD",Mi Musica Hits (720p)
-http://38.188.186.47:4000/play/a04n/index.m3u8
 #EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/NlKFNHS.png" tvg-id="HTV.us@Argentina",HTV
 http://45.171.64.30:6060/play/a012/index.m3u8
-#EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/RO9Dz3X.png" tvg-id="QuieroMusicaenmiIdioma.ar@SD",Quiero Musica
-http://158.172.155.130:8000/play/a00a/index.m3u8
-#EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/fJdvyrG.png" tvg-id="EUMusic.ua@SD",EU Music (1080p)
-http://stream.mcquack.net/261/index.m3u8
 #EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/NVxHxJn.png" tvg-id="TeleHit.mx@SD",TeleHit (1080p)
 http://186.148.196.100:8000/play/a01s
 #EXTINF:-1 group-title="Música" tvg-logo="https://i.imgur.com/4DfnOTA.png" tvg-id="Bandamax.mx@SD",Bandamax (1080p)
