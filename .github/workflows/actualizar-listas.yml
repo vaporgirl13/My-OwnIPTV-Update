@@ -5,6 +5,8 @@ on:
   push:
     paths:
       - no_funcionan.txt
+      - pausar.txt
+      - reanudar.txt
   workflow_dispatch:
 permissions:
   contents: write
@@ -25,7 +27,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in My_Own_IPTV.m3u8 lista_favoritos_filtrada.m3u8 informe_actualizacion.md no_funcionan.txt enlaces_descartados.csv; do
+          for f in My_Own_IPTV.m3u8 lista_favoritos_filtrada.m3u8 informe_actualizacion.md no_funcionan.txt enlaces_descartados.csv pausar.txt reanudar.txt canales_en_pausa.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           if git diff --cached --quiet; then
