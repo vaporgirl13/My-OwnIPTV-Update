@@ -103,8 +103,6 @@ http://181.224.200.5:2277/play/a00o/index.m3u8
 http://181.78.79.131:8000/play/a0qm
 #EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://i.imgur.com/3yXRbQy.png" tvg-id="Tooncast.us@Panregional",Tooncast
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
-#EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s26089_dark_360w_270h.png" tvg-id="CartoonitoLatinAmerica.us@SD",Cartoonito
-http://45.173.12.70:8000/play/a0hh
 #EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s60506_dark_360w_270h.png" tvg-id="DisneyJrLatinAmerica.ar@NorthHD",Disney Jr.
 http://181.78.14.26:4000/play/a073/index.m3u8
 #EXTINF:-1 group-title="Animación/Niños" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s60048_dark_360w_270h.png" tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlantic",Cartoon Network
@@ -181,8 +179,6 @@ https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/cxvkUvK.png" tvg-id="Televen.ve@SD",Televen (1080p)
 http://38.134.250.110:8000/play/a02i/index.m3u8
-#EXTINF:-1 group-title="General" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" tvg-id="TelefeBuenosAires.ar@SD",Telefe Buenos Aires (1080p)
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/yuEou9C.png" tvg-id="GlobalTV.pe@SD",Global TV (Peru) (1080p)
 http://190.93.224.42/GLOBAL/index.m3u8
 #EXTINF:-1 group-title="General" tvg-logo="https://i.imgur.com/v6nRdxQ.png" tvg-id="Globovision.ve@SD",Globovision (720p)
@@ -296,8 +292,6 @@ http://138.121.15.230:9002/TELEMUNDO/index.m3u8
 http://15.204.246.24:8080/LasEstrellasHD/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s39719_dark_360w_270h.png" tvg-id="CaracolInternacional.co@SD",Caracol Internacional
 http://45.238.141.222:8000/play/a0oo/index.m3u8
-#EXTINF:-1 group-title="Novelas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s37232_dark_360w_270h.png" tvg-id="TlnovelasMexico.mx@SD",Tlnovelas
-http://167.249.23.102:8000/play/a0g8/index.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://i.imgur.com/NuYwGok.png" tvg-id="TodoNovelas.es@SD",Todo Novelas (1080p)
 https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 #EXTINF:-1 group-title="Novelas" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s140026_dark_360w_270h.png" tvg-id="TNTNovelas.us@Colombia",TNT Novelas
@@ -358,5 +352,3 @@ http://200.59.191.177:8000/play/a00j/index.m3u8
 http://168.196.127.137:6001/play/a070/index.m3u8
 #EXTINF:-1 tvg-id="OndaTV.do@SD" tvg-logo="https://i.imgur.com/RUIyD9a.png" group-title="Favoritos",Onda TV (Dominican Republic) (720p)
 https://cnn.hostlagarto.com/ondatv/index.m3u8
-#EXTINF:-1 tvg-id="RedAmericaTV.bo@SD" tvg-logo="https://i.imgur.com/qYNmeDe.png" group-title="Favoritos",Red America TV (1080p)
-https://edge.enhdtv.com/redamerica/index.m3u8
