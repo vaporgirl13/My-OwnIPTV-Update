@@ -1,10 +1,16 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 167
-- Sin cambios: 151
-- Enlaces actualizados: 0
+- Sin cambios: 149
+- Enlaces actualizados: 1
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
+
+## Enlaces actualizados
+
+| Lista | Canal | Antes | Ahora |
+|---|---|---|---|
+| My_Own_IPTV.m3u8 | BBC Series | www.movistarplus.es | amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv |
 
 ## Canales en pausa
 
@@ -31,6 +37,7 @@ Se conserva el enlace que tienes. Cuando el index publique otro distinto, se act
 - **AMC** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/AMCHD/index.m3u8`
 - **Bom Cine (576p)** (My_Own_IPTV.m3u8) - `https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8`
 - **Cosmos Tv** (My_Own_IPTV.m3u8) - `https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8`
+- **Golden Edge (1080p)** (My_Own_IPTV.m3u8) - `http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8`
 - **TNT** (My_Own_IPTV.m3u8) - `http://45.134.141.161:2200/ARG/TNT/index.m3u8`
 - **Warner Channel Sur** (My_Own_IPTV.m3u8) - `http://15.204.246.24:8080/WarnerChannelHD/index.m3u8`
 - **History 2** (My_Own_IPTV.m3u8) - `http://138.121.15.230:9002/HISTORY-2/index.m3u8`
@@ -52,5 +59,5 @@ Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
 
 ## Avisos
 
-- My_Own_IPTV.m3u8: el mapa menciona 1 canal(es) que ya no estan con ese nombre en la lista (Golden Edge (1080p)). Si les cambiaste el nombre, actualiza mapa_global.csv.
+- My_Own_IPTV.m3u8: el mapa menciona 1 canal(es) que ya no estan con ese nombre en la lista (Golden (1080p)). Si les cambiaste el nombre, actualiza mapa_global.csv.
 
