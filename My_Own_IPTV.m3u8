@@ -102,7 +102,7 @@ http://181.78.8.199:8000/play/a0cu/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/L1h6W5Q.png" tvg-id="AMCenEspanol.us@SD",AMC en Espanol (1080p)
 https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/990f75eb-172d-42a8-bd8f-899ab38ba394/dle346g-728533d3-6a0e-4302-85ef-e1d800e847ee.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi85OTBmNzVlYi0xNzJkLTQyYTgtYmQ4Zi04OTlhYjM4YmEzOTQvZGxlMzQ2Zy03Mjg1MzNkMy02YTBlLTQzMDItODVlZi1lMWQ4MDBlODQ3ZWUucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.qpfxa0ELhoiGZHe6z_rbzj8dzlVssaWP8DXyhZBkR1Q" tvg-id="BBCDrama.uk@Spain",BBC Series
-https://www.movistarplus.es/recorte/m-DP/canal/BBDRA.png
+https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png" tvg-id="SonyMovies.us@SD",Sony Movies
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 #EXTINF:-1 group-title="Películas" tvg-logo="https://i.imgur.com/L1h6W5Q.png" tvg-id="AMCenEspanol.us@SD",AMC en Español
