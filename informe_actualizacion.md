@@ -1,16 +1,10 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 167
-- Sin cambios: 150
-- Enlaces actualizados: 1
+- Sin cambios: 151
+- Enlaces actualizados: 0
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
-
-## Enlaces actualizados
-
-| Lista | Canal | Antes | Ahora |
-|---|---|---|---|
-| My_Own_IPTV.m3u8 | BBC Series | www.movistarplus.es | amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv |
 
 ## Canales en pausa
 
@@ -58,5 +52,5 @@ Se conserva el ultimo enlace. Si vuelven a aparecer, se actualizaran solos.
 
 ## Avisos
 
-- My_Own_IPTV.m3u8: el mapa menciona 2 canal(es) que ya no estan con ese nombre en la lista (Azteca Internacional (1080p); Golden Edge (1080p)). Si les cambiaste el nombre, actualiza mapa_global.csv.
+- My_Own_IPTV.m3u8: el mapa menciona 1 canal(es) que ya no estan con ese nombre en la lista (Golden Edge (1080p)). Si les cambiaste el nombre, actualiza mapa_global.csv.
 
