@@ -1,10 +1,20 @@
 # Informe de actualizacion de listas
 
 - Canales revisados: 167
-- Sin cambios: 150
-- Enlaces actualizados: 0
+- Sin cambios: 145
+- Enlaces actualizados: 5
 - Cambiados por estar marcados como caidos: 0
 - No estan hoy en iptv-org (se conserva el enlace anterior): 2
+
+## Enlaces actualizados
+
+| Lista | Canal | Antes | Ahora |
+|---|---|---|---|
+| My_Own_IPTV.m3u8 | El Trece Internacional Latin America | 45.184.109.10 | cdnbarinas.tvzamora.com |
+| My_Own_IPTV.m3u8 | HBO Pop | 15.204.246.24:8080 | cdnbarinas.tvzamora.com |
+| My_Own_IPTV.m3u8 | HBO Xtreme Latin America | 181.78.61.202:8000 | cdnbarinas.tvzamora.com |
+| My_Own_IPTV.m3u8 | Discovery Science Latin America (720p) | 45.171.64.30:6060 | cdnbarinas.tvzamora.com |
+| My_Own_IPTV.m3u8 | Animal Planet | 15.204.246.24:8080 | cdnbarinas.tvzamora.com |
 
 ## Canales en pausa
 
